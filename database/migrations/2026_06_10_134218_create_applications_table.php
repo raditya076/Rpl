@@ -20,6 +20,8 @@ return new class extends Migration
             $table->text('cover_letter')->nullable();
             $table->integer('expected_salary')->nullable();
             $table->string('status')->default('submitted');
+            $table->text('hr_notes')->nullable();
+            $table->text('public_message')->nullable();
             $table->timestamps();
         });
     }

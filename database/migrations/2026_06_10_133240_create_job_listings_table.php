@@ -17,6 +17,9 @@ return new class extends Migration
             $table->string('title');
             $table->text('description')->nullable();
             $table->string('status')->default('published'); // published, closed
+            $table->integer('salary_min')->nullable();
+            $table->integer('salary_max')->nullable();
+            $table->string('type')->default('full_time'); // full_time, part_time, contract, internship
             $table->date('deadline')->nullable();
             $table->timestamps();
         });
